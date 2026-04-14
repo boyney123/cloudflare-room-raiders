@@ -1,0 +1,27 @@
+{
+  "name": "cloudflare-room-raiders",
+  "version": "0.1.0",
+  "description": "A small dungeon-crawler game built to learn Cloudflare Workers, Durable Objects, Workers AI, and Dynamic Workers.",
+  "license": "MIT",
+  "author": "David Boyne",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boyney123/cloudflare-room-raiders.git"
+  },
+  "homepage": "https://github.com/boyney123/cloudflare-room-raiders#readme",
+  "bugs": {
+    "url": "https://github.com/boyney123/cloudflare-room-raiders/issues"
+  },
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "start": "wrangler dev",
+    "cf-typegen": "wrangler types"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250101.0",
+    "@types/node": "^25.6.0",
+    "typescript": "^5.5.2",
+    "wrangler": "^4.82.0"
+  }
+}
